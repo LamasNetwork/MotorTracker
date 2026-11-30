@@ -8,6 +8,7 @@
   {"type": "finish", "name": "Chegada SS1 (motos)", "lat": 37.392444, "lon": -8.425597, "note": "Coordenadas oficiais da secção SS1 (motos); carros por confirmar"},
   {"type": "assist", "name": "Parque de Assistência - Parque de Feiras e Mercados", "lat": 37.1149549, "lon": -8.6792032, "note": "Locais de Interesse (coordenadas oficiais)"},
   {"type": "gas", "name": "Reabastecimento - saída da Assistência nº2 e nº4", "lat": 37.1149549, "lon": -8.6792032, "note": "Aditamento nº3 art. 9.5 / Itinerário; ponto da assistência, aprox."},
+  {"type": "gas", "name": "Reabastecimento CEPSA Av. dos Descobrimentos (carros)", "lat": 37.109971, "lon": -8.676679, "note": "Aditamento nº3 (CCD) art. 9.5; ligação para a partida dos SS1 e SS2"},
   {"type": "gas", "name": "GAZ 1 (motos)", "lat": 37.313862, "lon": -8.763471, "note": "Zonas de reabastecimento autorizado (coordenadas oficiais, canal FMP)"},
   {"type": "gas", "name": "GAZ 2 (motos)", "lat": 37.437557, "lon": -8.445138, "note": "Zonas de reabastecimento autorizado (coordenadas oficiais, canal FMP)"},
   {"type": "fuel", "name": "GALP Lagos", "lat": 37.111118, "lon": -8.679594, "note": "Postos autorizados (Locais de Interesse); Briefing V2"},
