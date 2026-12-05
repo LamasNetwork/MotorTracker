@@ -1,0 +1,10 @@
+[
+  {"type": "start", "name": "Partida PEC 1/2 - Valongo / Macinhata", "lat": 40.632414, "lon": -8.370496, "note": "Coordenadas oficiais das secções T01/T02"},
+  {"type": "finish", "name": "Chegada PEC 1/2 - Valongo / Macinhata", "lat": 40.666578, "lon": -8.34292, "note": "Coordenadas oficiais das secções T01/T02"},
+  {"type": "start", "name": "Partida PEC 3 - Super Especial Águeda", "lat": 40.580565, "lon": -8.43985, "note": "Coordenadas oficiais da secção T03"},
+  {"type": "finish", "name": "Chegada PEC 3 - Super Especial Águeda", "lat": 40.577722, "lon": -8.447679, "note": "Coordenadas oficiais da secção T03"},
+  {"type": "start", "name": "Partida PEC Águas Serranas", "lat": 40.576368, "lon": -8.33411, "note": "Coordenadas oficiais das secções T04/T06; nome aprox., por confirmar"},
+  {"type": "finish", "name": "Chegada PEC Águas Serranas", "lat": 40.567925, "lon": -8.363723, "note": "Coordenadas oficiais das secções T04/T06; nome aprox., por confirmar"},
+  {"type": "start", "name": "Partida PEC Préstimo", "lat": 40.624166, "lon": -8.363222, "note": "Coordenadas oficiais das secções T05/T07; nome aprox., por confirmar"},
+  {"type": "finish", "name": "Chegada PEC Préstimo", "lat": 40.577044, "lon": -8.358158, "note": "Coordenadas oficiais das secções T05/T07; nome aprox., por confirmar"}
+]
