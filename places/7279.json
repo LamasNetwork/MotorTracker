@@ -1,0 +1,6 @@
+[
+  {"type": "pf", "name": "Parque Fechado / Parque de Partida - Praça da República (Câmara Municipal)", "lat": 37.12516, "lon": -7.649927, "note": "Regulamento Particular (programa horário)"},
+  {"type": "start", "name": "Partida do Rali - Parque de Partida (Praça da República)", "lat": 37.12516, "lon": -7.649927, "note": "Regulamento Particular; mesmo local do parque fechado, aprox."},
+  {"type": "finish", "name": "Chegada - Parque Fechado (Praça da República)", "lat": 37.12516, "lon": -7.649927, "note": "Regulamento Particular; chegadas das secções 1 e 2 no parque fechado"},
+  {"type": "assist", "name": "Parque de Assistência - junto ao Mercado de Tavira", "lat": 37.122853, "lon": -7.641524, "note": "Regulamento Particular (programa horário)"}
+]
