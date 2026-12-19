@@ -1,0 +1,20 @@
+[
+  {"type": "start", "name": "Partida T01", "lat": 40.167937, "lon": -8.886213, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T02", "lat": 40.167765, "lon": -8.84224, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T03", "lat": 40.190558, "lon": -8.829238, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T04", "lat": 40.164503, "lon": -8.76505, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T05", "lat": 40.20792, "lon": -8.849458, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T06", "lat": 40.17302, "lon": -8.889535, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T07", "lat": 40.212023, "lon": -8.843295, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T08", "lat": 40.230762, "lon": -8.783085, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T09", "lat": 40.235725, "lon": -8.737747, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T10", "lat": 40.190078, "lon": -8.760233, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T11", "lat": 40.164503, "lon": -8.761582, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T12", "lat": 40.163495, "lon": -8.811745, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T13", "lat": 40.177307, "lon": -8.828742, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T14", "lat": 40.126082, "lon": -8.852983, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T15", "lat": 40.105192, "lon": -8.832768, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T16", "lat": 40.103555, "lon": -8.751122, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T17", "lat": 40.09577, "lon": -8.747398, "note": "coordenadas oficiais"},
+  {"type": "start", "name": "Partida T18", "lat": 40.063663, "lon": -8.814145, "note": "coordenadas oficiais"}
+]
